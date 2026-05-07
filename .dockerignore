@@ -1,0 +1,37 @@
+# Version control
+.git/
+.gitignore
+
+# Frontend (not needed in backend image)
+frontend/
+
+# Dev tooling
+notebooks/
+scripts/
+tests/
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+*.DS_Store
+
+# Env files with secrets
+.env
+.env.*

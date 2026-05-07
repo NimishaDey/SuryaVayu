@@ -1,0 +1,57 @@
+[
+  {
+    "plant_id": "SOL_01",
+    "name": "Pavagada Solar",
+    "latitude": 14.1,
+    "longitude": 77.28,
+    "elevation": 650,
+    "capacity_mw": 100.0,
+    "asset_type": "solar",
+    "inverter_class": "string",
+    "commissioning_year": 2020
+  },
+  {
+    "plant_id": "SOL_02",
+    "name": "Tumkur Solar",
+    "latitude": 13.34,
+    "longitude": 77.1,
+    "elevation": 820,
+    "capacity_mw": 50.0,
+    "asset_type": "solar",
+    "inverter_class": "central",
+    "commissioning_year": 2018
+  },
+  {
+    "plant_id": "SOL_03",
+    "name": "Raichur Solar",
+    "latitude": 16.2,
+    "longitude": 77.36,
+    "elevation": 410,
+    "capacity_mw": 75.0,
+    "asset_type": "solar",
+    "inverter_class": "string",
+    "commissioning_year": 2022
+  },
+  {
+    "plant_id": "WND_01",
+    "name": "Chitradurga Wind",
+    "latitude": 14.23,
+    "longitude": 76.4,
+    "elevation": 780,
+    "capacity_mw": 120.0,
+    "asset_type": "wind",
+    "turbine_class": "IEC_IIA",
+    "commissioning_year": 2017
+  },
+  {
+    "plant_id": "WND_02",
+    "name": "Gadag Wind",
+    "latitude": 15.43,
+    "longitude": 75.62,
+    "elevation": 680,
+    "capacity_mw": 90.0,
+    "asset_type": "wind",
+    "turbine_class": "IEC_IA",
+    "commissioning_year": 2019
+  }
+]

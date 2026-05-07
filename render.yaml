@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: suryavayu-api
+    runtime: docker
+    plan: free          # upgrade to "starter" if you need more RAM
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: MODELS_DIR
+        value: models
+      - key: DATA_DIR
+        value: data/synthetic
+      # After your Vercel deploy, replace the placeholder below with your
+      # actual frontend URL (e.g. https://suryavayu.vercel.app)
+      - key: CORS_ORIGINS
+        value: https://YOUR_APP.vercel.app,http://localhost:5173
+    healthCheckPath: /health

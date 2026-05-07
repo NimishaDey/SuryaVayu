@@ -1,0 +1,5 @@
+/* Minimal reset - App.css handles all styling */
+#root {
+  width: 100%;
+  height: 100%;
+}
